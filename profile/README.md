@@ -65,6 +65,15 @@
 | MySQL 8.4 | 로컬은 Docker, 운영은 AWS RDS |
 | Flyway | 스키마 마이그레이션 |
 
+### 파일·푸시
+
+| 기술 | 용도 |
+| --- | --- |
+| AWS S3 (AWS SDK for Java 2) | 사진 저장 (비공개 버킷 + 서명 URL) |
+| Thumbnailator | 사진 썸네일 생성 |
+| LocalStack | 로컬·테스트에서 S3 대신 사용 |
+| Firebase Cloud Messaging | 푸시 알림 |
+
 ## 구성
 
 ```
