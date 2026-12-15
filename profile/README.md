@@ -1,0 +1,45 @@
+# 🏠 우리집
+
+**가족의 안전과 소통을 한곳에서.**
+우리집은 가족끼리 위치를 나누고, 위급할 때 SOS를 보내고, 채팅·일정·사진·용돈까지 함께 관리하는 가족 전용 앱입니다.
+
+## 주요 기능
+
+| 기능 | 설명 |
+| --- | --- |
+| 👨‍👩‍👧 가족 그룹 | 초대 코드로 가족을 만들고 모으며, 방장 위임·나가기를 관리합니다 |
+| 📍 위치 공유 | 가족의 실시간 위치를 보고, 등록한 장소에 도착·출발하면 알림을 받습니다 |
+| 🚨 SOS | 버튼 하나로 가족 모두에게 긴급 알림을 보냅니다 |
+| 💬 채팅 | 가족 단체 채팅방에서 메시지와 사진을 주고받고, 읽음을 확인합니다 |
+| 📅 캘린더 | 가족 일정과 할 일을 함께 관리하고, 전날·당일에 알림을 받습니다 |
+| 🖼️ 앨범 | 가족 사진을 앨범으로 모으고 댓글을 남깁니다 |
+| 💰 용돈 요청 | 자녀가 용돈을 요청하고, 보호자가 완료·거절합니다 |
+| 🔔 푸시 알림 | 채팅·일정·용돈·공지 알림을 종류별로 켜고 끌 수 있습니다 |
+| 🛡️ 신고·문의·공지 | 관리자 웹에서 회원·가족·신고·문의·공지를 운영합니다 |
+
+## 저장소
+
+| 저장소 | 설명 | 기술 |
+| --- | --- | --- |
+| [urijip-server](https://github.com/urijip-team/urijip-server) | 앱과 관리자 웹이 쓰는 백엔드 API 서버 | Java 25, Spring Boot 4, MySQL, AWS S3, FCM |
+| [urijip-app](https://github.com/urijip-team/urijip-app) | 가족이 쓰는 모바일 앱 | Flutter |
+| [urijip-web](https://github.com/urijip-team/urijip-web) | 운영자용 관리자 웹 | React |
+
+## 구성
+
+```
+ 모바일 앱 (Flutter) ──┐   REST · WebSocket(STOMP)
+                      ├──▶ urijip-server ──▶ MySQL
+ 관리자 웹 (React) ────┘          │
+                                 ├──▶ AWS S3 (사진)
+                                 └──▶ Firebase Cloud Messaging (푸시)
+```
+
+- 서버는 `main`에 머지되면 GitHub Actions가 Docker 이미지를 만들어 [GHCR](https://github.com/orgs/urijip-team/packages)에 올리고 EC2에 배포합니다.
+- 운영 서버는 Prometheus·Loki·Grafana로 지표와 로그를 모니터링합니다.
+
+## 함께 일하는 방식
+
+- 작업마다 `<type>/<짧은-영문-이름>` 브랜치를 만들고 PR로 합칩니다.
+- 커밋 메시지와 PR 제목은 `<type>: <한국어 설명>` 형식입니다. (`feat`, `fix`, `refactor`, `test`, `docs`, `chore`)
+- CI 빌드와 테스트가 통과해야 머지합니다.
