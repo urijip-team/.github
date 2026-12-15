@@ -49,6 +49,15 @@
 | springdoc-openapi (Swagger UI) | API 문서 |
 | Jackson 3 · Lombok | JSON 변환 · 보일러플레이트 제거 |
 
+### 인증·보안
+
+| 기술 | 용도 |
+| --- | --- |
+| Spring Security | 경로별 인증·권한 |
+| JWT (jjwt) | Access 30분 · Refresh 14일 토큰 |
+| BCrypt | 비밀번호 저장 |
+| AES | 계좌번호 암호화 |
+
 ## 구성
 
 ```
