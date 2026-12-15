@@ -74,6 +74,15 @@
 | LocalStack | 로컬·테스트에서 S3 대신 사용 |
 | Firebase Cloud Messaging | 푸시 알림 |
 
+### 테스트
+
+| 기술 | 용도 |
+| --- | --- |
+| JUnit 5 · AssertJ · Mockito | 단위·통합 테스트 |
+| MockMvcTester | 컨트롤러 테스트 |
+| Testcontainers | 실제 MySQL·LocalStack으로 테스트 |
+| ArchUnit | 패키지 구조·의존 방향 검사 |
+
 ## 구성
 
 ```
