@@ -37,6 +37,18 @@
 | Flutter | 모바일 앱 |
 | React | 관리자 웹 |
 
+### 서버 (Spring)
+
+| 기술 | 용도 |
+| --- | --- |
+| Spring Web MVC | REST API |
+| Spring WebSocket (STOMP) | 채팅·위치의 실시간 전달 |
+| Spring Data JPA (Hibernate) | DB 접근 |
+| Spring Validation | 요청 값 검증 |
+| Spring Boot Actuator | 상태 확인·지표 |
+| springdoc-openapi (Swagger UI) | API 문서 |
+| Jackson 3 · Lombok | JSON 변환 · 보일러플레이트 제거 |
+
 ## 구성
 
 ```
