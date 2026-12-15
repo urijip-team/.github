@@ -25,6 +25,10 @@
 | [urijip-app](https://github.com/urijip-team/urijip-app) | 가족이 쓰는 모바일 앱 | Flutter |
 | [urijip-web](https://github.com/urijip-team/urijip-web) | 운영자용 관리자 웹 | React |
 
+## 기술 스택
+
+분야 구분 없이 우리집에 쓰인 기술을 모두 모았습니다.
+
 ## 구성
 
 ```
