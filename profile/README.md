@@ -83,6 +83,15 @@
 | Testcontainers | 실제 MySQL·LocalStack으로 테스트 |
 | ArchUnit | 패키지 구조·의존 방향 검사 |
 
+### 모니터링·로그
+
+| 기술 | 용도 |
+| --- | --- |
+| Micrometer · Prometheus | 지표 수집 |
+| Micrometer Tracing (Brave) | 요청마다 `traceId` 부여 |
+| Grafana Loki · Alloy | 로그 저장 · 수집 |
+| Grafana | 대시보드 |
+
 ## 구성
 
 ```
