@@ -101,6 +101,13 @@
 | GitHub Container Registry | 서버 이미지 저장 |
 | GitHub Actions | CI 빌드·테스트, 이미지 빌드, EC2 자동 배포 |
 
+### 협업
+
+| 기술 | 용도 |
+| --- | --- |
+| Git · GitHub | 브랜치 + PR 흐름 |
+| Notion | 기능명세서 · API 명세서 · ERD |
+
 ## 구성
 
 ```
