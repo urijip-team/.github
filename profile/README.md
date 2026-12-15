@@ -92,6 +92,15 @@
 | Grafana Loki · Alloy | 로그 저장 · 수집 |
 | Grafana | 대시보드 |
 
+### 인프라·배포
+
+| 기술 | 용도 |
+| --- | --- |
+| Docker · Docker Compose | 서버 이미지 · 로컬 MySQL·LocalStack·모니터링 |
+| AWS EC2 · RDS · IAM | 운영 서버 · DB · 권한 |
+| GitHub Container Registry | 서버 이미지 저장 |
+| GitHub Actions | CI 빌드·테스트, 이미지 빌드, EC2 자동 배포 |
+
 ## 구성
 
 ```
